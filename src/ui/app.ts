@@ -62,23 +62,6 @@ export function startApp(): void {
     correct: (item) => forms.correct(item.name[state.lang]),
   };
 
-  // ----- theme -----
-  const themeBtn = must('#theme-btn', HTMLButtonElement);
-  const setTheme = (theme: 'light' | 'dark' | null): void => {
-    if (theme) root.dataset['theme'] = theme;
-    else delete root.dataset['theme'];
-    const dark = theme === 'dark' || (theme === null && window.matchMedia('(prefers-color-scheme: dark)').matches);
-    themeBtn.setAttribute('aria-pressed', String(dark));
-    themeBtn.replaceChildren(icon(dark ? 'sun' : 'moon'));
-  };
-  const storedTheme = safeGet('sa.theme');
-  setTheme(storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : null);
-  themeBtn.addEventListener('click', () => {
-    const next = themeBtn.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
-    safeSet('sa.theme', next);
-    setTheme(next);
-  });
-
   // ----- hero -----
   const moodsHost = must('#moods', HTMLElement);
   const choose = (mood: MoodChoice): void => {
@@ -242,13 +225,10 @@ export function startApp(): void {
   show(pickNext(filmed.length ? filmed : pool, null), false);
   observeReveal(document);
   scrollSpy();
-  // the wall's leaves sway only while the hero is on screen
+  // the room photograph is applied once the page has loaded
   const env = document.querySelector('.env');
   const light = (): void => { window.setTimeout(() => env?.classList.add('is-lit'), 300); };
   if (document.readyState === 'complete') light();
   else window.addEventListener('load', light, { once: true });
-  if (env && typeof IntersectionObserver !== 'undefined') {
-    new IntersectionObserver((entries) => env.classList.toggle('is-still', !entries.some((e) => e.isIntersecting))).observe(must('#pick', HTMLElement));
-  }
   document.body.classList.add('is-ready');
 }
