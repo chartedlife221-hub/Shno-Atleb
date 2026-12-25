@@ -82,6 +82,7 @@ export function setupDialog(copy: (text: string) => void): OrderDialog {
       cafe.textContent = `${item.cafe[lang]} · ${translate(lang, `area_${item.area}`)}`;
       price.textContent = formatPrice(item.priceKwd, lang);
       map.href = mapUrl(item);
+      map.hidden = item.cafe.en.startsWith('Local Roaster');
       must('#dlg-demo', HTMLElement).hidden = !DATA_IS_DEMO;
       const has = handoff.has(item);
       note.textContent = has ? '' : translate(lang, 'noFootage');

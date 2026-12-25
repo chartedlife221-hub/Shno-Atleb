@@ -47,7 +47,9 @@ export function ticket(item: MenuItem, lang: Lang, actions: CardActions, now: Da
           { class: 'ticket__actions' },
           btn('eye', t('showBarista'), () => actions.show(item), 'tbtn--main'),
           btn('copy', t('copyOrder'), () => actions.copy(item)),
-          h('a', { class: 'tbtn', attrs: { href: mapUrl(item), target: '_blank', rel: 'noopener noreferrer', 'aria-label': `${t('mapLink')}: ${item.cafe[lang]}` } }, icon('pin'), h('span', {}, t('mapLink'))),
+          item.cafe.en.startsWith('Local Roaster')
+            ? h('span', { class: 'tbtn', attrs: { 'aria-disabled': 'true' } }, icon('pin'), h('span', {}, t('sampleNoLocation')))
+            : h('a', { class: 'tbtn', attrs: { href: mapUrl(item), target: '_blank', rel: 'noopener noreferrer', 'aria-label': `${t('mapLink')}: ${item.cafe[lang]}` } }, icon('pin'), h('span', {}, t('mapLink'))),
           btn('plus', t('correctLink'), () => actions.correct(item)),
         ),
       ),

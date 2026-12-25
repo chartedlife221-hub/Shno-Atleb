@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Shno Atleb (\u0634\u0646\u0648 \u0623\u0637\u0644\u0628\u061f): the exact order to get in Kuwait. A curated, bilingual best-seller discovery site.",
+  "description": "Shno Atleb (\u0634\u0646\u0648 \u0623\u0637\u0644\u0628\u061f): the exact order to get in Kuwait. A bilingual sample guide to coffee order ideas in Kuwait.",
   "scripts": {
     "dev": "bun --watch scripts/dev.ts",
     "build": "bun scripts/build.ts",
