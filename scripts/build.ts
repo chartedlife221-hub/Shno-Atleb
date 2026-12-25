@@ -49,7 +49,7 @@ function csp(endpoint: string): string {
   return [
     "default-src 'self'", "script-src 'self'", "style-src 'self'", "img-src 'self'", "font-src 'self'",
     `connect-src ${connect}`, "form-action 'self'", "base-uri 'self'", "object-src 'none'", "frame-src 'none'",
-    "worker-src 'none'", "manifest-src 'self'", "require-trusted-types-for 'script'", 'upgrade-insecure-requests',
+    "worker-src 'self'", "manifest-src 'self'", "require-trusted-types-for 'script'", 'upgrade-insecure-requests',
   ].join('; ');
 }
 

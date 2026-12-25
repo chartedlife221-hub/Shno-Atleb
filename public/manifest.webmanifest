@@ -1,10 +1,11 @@
 {
   "name": "شنو أطلب؟ · Shno Atleb",
   "short_name": "شنو أطلب؟",
-  "description": "The exact coffee and dessert order at Kuwait's best-selling cafés.",
+  "description": "Independent sample guide to coffee and dessert order ideas in Kuwait — demo data, not yet verified.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
+  "id": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#120c08",

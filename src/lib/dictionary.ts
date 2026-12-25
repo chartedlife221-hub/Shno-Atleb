@@ -24,6 +24,7 @@ export const ar = {
   greetNight: 'سهرانين؟',
   heroTitle: 'شنو أطلب؟',
   heroSub: 'أفكار طلبات للتجربة تقولها للباريستا — بيانات تجريبية بانتظار التحقق.',
+  heroSample: 'مثال تجريبي · السعر والترتيب غير مؤكدين',
   moodLegend: 'شنو مزاجك؟',
   mood_any: 'فاجئني',
   mood_cold: 'أبي شي بارد',
@@ -53,11 +54,11 @@ export const ar = {
   dlgShare: 'شارك',
   dlgMap: 'افتح الخريطة',
   dlgCopy: 'انسخ',
-  shareText: '{name} من {cafe} ({area}): الطلب الصح من شنو أطلب؟',
+  shareText: '{name} من {cafe} ({area}): فكرة طلب تجريبية من شنو أطلب؟',
 
   // ticker + top 10
   tickerLabel: 'أمثلة للتجربة هالأسبوع',
-  topTitle: 'أفضل ١٠ (مثال)',
+  topTitle: '١٠ أفكار (مثال)',
   topSub: 'قائمة تجريبية لعرض الفكرة، مو ترتيب حقيقي. الأسماء والأسعار غير مؤكدة.',
 
   // browse
@@ -92,12 +93,12 @@ export const ar = {
   src_delivery_app_ranking: 'ترتيب تطبيق توصيل',
   src_community_submission: 'مشاركة من المجتمع',
   badge_most_ordered: 'فكرة للتجربة',
-  badge_staff_pick: 'ترشيح تجريبي',
+  badge_staff_pick: 'فكرة تجريبية',
   badge_cult_favorite: 'تجربة مقترحة',
   badge_local_favorite: 'فكرة من المنطقة (تجريبي)',
   mapLink: 'الخريطة',
   correctLink: 'صحّح معلومة',
-  rankLabel: 'المركز {n}',
+  rankLabel: 'مثال {n}',
 
   // areas
   areasTitle: 'تصفّح حسب المنطقة',
@@ -119,7 +120,7 @@ export const ar = {
   areaPinAria: '{area}: {count}',
 
   // forms
-  submitTitle: 'عندك طلب مفضل؟',
+  submitTitle: 'عندك طلب تقترحه؟',
   submitSub: 'شاركنا الاسم بالضبط، ونراجعه قبل النشر.',
   sCafe: 'الكافيه',
   sOrder: 'اسم الطلب بالضبط',
@@ -174,6 +175,7 @@ export const en: Record<Key, string> = {
   greetNight: 'Up late?',
   heroTitle: 'What should I order?',
   heroSub: 'Sample order ideas to say at the counter — demo data, not yet verified.',
+  heroSample: 'Sample entry · price and ranking not verified',
   moodLegend: 'What are you in the mood for?',
   mood_any: 'Surprise me',
   mood_cold: 'Something cold',
@@ -202,10 +204,10 @@ export const en: Record<Key, string> = {
   dlgShare: 'Share',
   dlgMap: 'Open map',
   dlgCopy: 'Copy',
-  shareText: '{name} from {cafe} ({area}): the exact order, via Shno Atleb',
+  shareText: '{name} from {cafe} ({area}): a sample order idea, via Shno Atleb',
 
-  tickerLabel: 'Sample picks to try this week',
-  topTitle: 'Top 10 (sample)',
+  tickerLabel: 'Sample ideas to try this week',
+  topTitle: '10 ideas (sample)',
   topSub: 'A sample list to show the idea, not a real ranking. Names and prices are unverified.',
 
   browseTitle: 'All orders',
@@ -238,12 +240,12 @@ export const en: Record<Key, string> = {
   src_delivery_app_ranking: 'Delivery-app ranking',
   src_community_submission: 'Community submission',
   badge_most_ordered: 'Sample idea',
-  badge_staff_pick: 'Sample pick',
+  badge_staff_pick: 'Sample entry',
   badge_cult_favorite: 'Suggested try',
   badge_local_favorite: 'Area idea (sample)',
   mapLink: 'Map',
   correctLink: 'Correct this',
-  rankLabel: 'No. {n}',
+  rankLabel: 'Sample {n}',
 
   areasTitle: 'Browse by area',
   areasSub: 'Tap an area to see its orders.',
@@ -263,7 +265,7 @@ export const en: Record<Key, string> = {
   area_farwaniya: 'Farwaniya',
   areaPinAria: '{area}: {count}',
 
-  submitTitle: 'Got a favorite order?',
+  submitTitle: 'Got an order to suggest?',
   submitSub: 'Tell us the exact name. We review it before publishing.',
   sCafe: 'Café',
   sOrder: 'Exact order name',
